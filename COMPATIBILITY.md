@@ -1,0 +1,7 @@
+# Compatibility & testing
+
+Target: Minecraft Java Edition 26.3, Fabric, EMF 3.3.17 and ETF 7.2.11. Install Fabric API. Classic and Slim geometry are identical; exact public ZIP was run with a Slim test profile under software OpenGL without shaders. The local-player rule activated the intended wings and the hidden standard Elytra model; standing, walking, sprinting, stopping, equipping, gliding and landing were exercised. 106 custom model IDs, no EMF loading errors and no nonfinite sampled transforms in the test harness. Other players use the base attachment models by selection rule; multiplayer visibility was not separately tested.
+
+A separate V12 comparison found arm-to-feather contact in some calculated sprint poses and a few fast walking poses with expanded arm geometry. This may not be visible in-game and depends on equipment and other packs. Some custom armor, capes, player-model packs and shader combinations may still clip or flicker. If you observe this, please include an in-game screenshot and a list of relevant mods/packs in an issue.
+
+A resource pack changes visuals on the client only. It does not grant flight, remove the Elytra item, change durability or add gameplay features. Other players need their own installation to see their own wings. No dependency, game assets, external texture packs or custom skin is bundled. The artwork is AI-assisted promotional art; the gallery shows genuine in-game captures.
